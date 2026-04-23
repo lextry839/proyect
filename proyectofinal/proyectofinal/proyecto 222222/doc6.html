@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hospital SaludPlus Premium</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:#f4f7fa;
+}
+
+/* PERFIL MÉDICO */
+.doctor-profile{
+    max-width:1000px;
+    margin:60px auto;
+    background:linear-gradient(135deg,#ffffff,#eef6f6);
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,0.12);
+    display:flex;
+    flex-wrap:wrap;
+}
+
+/* IMAGEN */
+.doctor-profile .banner{
+    width:100%;
+    height:auto;
+    object-fit:cover;
+}
+
+/* CONTENIDO */
+.doctor-content{
+    width:50%;
+    padding:30px;
+}
+
+.doctor-content h2{
+    color:#0a6c6c;
+    font-size:28px;
+    margin-bottom:5px;
+}
+
+.doctor-content h3{
+    color:#444;
+    font-weight:500;
+    margin-bottom:20px;
+}
+
+/* TITULOS */
+.section-title{
+    font-weight:600;
+    color:#0a6c6c;
+    margin-top:15px;
+}
+
+/* TEXTO */
+.doctor-content p{
+    line-height:1.7;
+    margin-bottom:10px;
+    color:#333;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .doctor-profile{
+        flex-direction:column;
+    }
+
+    .doctor-profile .banner,
+    .doctor-content{
+        width:100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="doctor-profile">
+
+    <img class="banner" src="img/doc10.jpg" alt="Dr. Magdaleno H.">
+
+    <div class="doctor-content">
+        <h2>Dr. Magdaleno H.</h2>
+        <h3>Neurocirugía</h3>
+
+        <p class="section-title">Perfil profesional</p>
+        <p>Especialista en cirugía del sistema nervioso central.</p>
+
+        <p class="section-title">Formación académica</p>
+        <p>Universidad Nacional Autónoma de México (UNAM).</p>
+
+        <p class="section-title">Áreas de atención</p>
+        <p>Cerebro, médula espinal y columna vertebral.</p>
+
+        <p class="section-title">Experiencia clínica</p>
+        <p>Cirugía de tumores cerebrales, trauma craneal y columna compleja.</p>
+
+        <p class="section-title">Enfoque médico</p>
+        <p>Intervenciones quirúrgicas de alta precisión en casos críticos neurológicos.</p>
+    </div>
+
+</section>
+
+</body>
+</html>
